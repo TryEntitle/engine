@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Agent output
+agents/social_media/drafts_log.jsonl
+
+# macOS
+.DS_Store
